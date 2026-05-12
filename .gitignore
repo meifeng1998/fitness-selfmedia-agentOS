@@ -1,0 +1,5 @@
+.DS_Store
+
+# Local reference PDFs can exceed GitHub's 100MB file limit.
+资料/*.pdf
+资料/**/*.pdf
